@@ -1,0 +1,8 @@
+{
+  "type": "module",
+  "dependencies": {
+    "commander": "^14.0.2",
+    "html-to-text": "^9.0.5",
+    "pdfkit": "^0.17.2"
+  }
+}
